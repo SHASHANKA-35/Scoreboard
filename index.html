@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&family=Orbitron&family=Raleway+Dots&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container">
+            <div class="HOME">
+                <h1>HOME</h1>
+                <p id="score-home">0</p>
+                <div id="buttons">
+                    <button onclick="plus_oneH()">+1</button>
+                    <button onclick="plus_twoH()">+2</button>
+                    <button onclick="plus_threeH()">+3</button>
+                </div>
+            </div>
+            <div class="GUEST">
+                <h1>GUEST</h1>
+                <p id="score-guest">0</p>
+                 <div id="buttons">
+                    <button onclick="plus_oneG()">+1</button>
+                    <button onclick="plus_twoG()">+2</button>
+                    <button onclick="plus_threeG()">+3</button>
+                </div>
+            </div>
+            <button id="res" onclick="reset()">RESET EVERYTHING</button>
+        </div>
+        <script src="./index.js"></script>
+    </body>   
+</html>
